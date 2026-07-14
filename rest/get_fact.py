@@ -7,7 +7,7 @@ def get_route():
     retrievedCategory = None # TODO: (Task P5.3) Get category from query parameters if provided, or set to None if not provided
 
     # TODO: (Task P5.3) Pass in category argument
-    fact = None # TODO: (Task P0.2) Call database function to get a random fact
+    fact = get_fact() # TODO: (Task P0.2) Call database function to get a random fact
 
     # Check if the client wants JSON response based on query parameters
     wants_json = request.args.get("json") in ("1", "true", "True")
@@ -24,7 +24,7 @@ def get_route():
     # TODO: (Task P4.4) Add category data
     return render_template(
         "generate.html",
-        None, # TODO: (Task P0.2) Update here (where None) to pass the fact data to the template
+        fact.fact, # TODO: (Task P0.2) Update here (where None) to pass the fact data to the template
         None, 
         None,
         None
