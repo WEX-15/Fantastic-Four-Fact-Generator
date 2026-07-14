@@ -22,9 +22,8 @@ def get_fact() -> Fact:
             return Fact(result['id'], result['fact'])
             # TODO: (Task P3.1) Add the likes and dislikes counts to the Fact object
             # TODO: (Task P4.2) Add the category information
-            return Fact()
         else:
-            return Fact() # TODO: (Task P0.1) Create and return an empty Fact object if no result is found
+            return Fact(None, None) # TODO: (Task P0.1) Create and return an empty Fact object if no result is found
 
 def get_facts_by_category() -> List[str]:
     provider = SQLiteConnectionProvider()
