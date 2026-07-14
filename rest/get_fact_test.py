@@ -89,6 +89,7 @@ class TestGetFactRoute:
             # ACT
             with pytest.raises(Exception) as exc_info:
                 # TODO: Call the get_route function
+                return None
 
             # ASSERT
             assert "" in str(exc_info.value) # TODO: Verify that the exception message contains the correct error message
@@ -109,6 +110,7 @@ class TestGetFactRoute:
                 # ACT
                 with pytest.raises(Exception) as exc_info:
                     # TODO: Call the get_route function
+                    return None
 
                 # ASSERT
                 assert "" in str(exc_info.value) # TODO: Verify that the exception message contains the correct error message
