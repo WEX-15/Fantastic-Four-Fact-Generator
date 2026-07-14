@@ -170,19 +170,19 @@ body {
 /*TASK: Style the home page */
 .home-container {
     /*This is image that will be rendered on your website's home page. TASK: Select an image from static/images/backgrounds that suits your teams chosen UI design */
-    background-image: url("../images/backgrounds/mother-of-pearl.jpg");
+    background-image: url("../images/backgrounds/shrek.webp");
 }
 
 /*TASK: Style the generate fact page */
 .generate-container {
     /*This is image that will be rendered on your website's fact generation page. TASK: Select an image from static/images/backgrounds that suits your teams chosen UI design */
-    background-image: url("../images/backgrounds/paper.jpg");
+    background-image: url("../images/backgrounds/skydiving-chicken.jpg");
 }
 
 /*TASK: Style the create fact form page */
 .create-container {
     /*This is image that will be rendered on your website's fact creation form page. TASK: Select an image from static/images/backgrounds that suits your teams chosen UI design */
-    background-image: url("../images/backgrounds/mother-of-pearl.jpg");
+    background-image: url("../images/backgrounds/obese-horse.png");
     background-color: rgba(255,255,255,0.6);
     background-blend-mode: lighten;
 }
