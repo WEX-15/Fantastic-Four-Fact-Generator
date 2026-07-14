@@ -24,8 +24,6 @@ def get_route():
     # TODO: (Task P4.4) Add category data
     return render_template(
         "generate.html",
-        fact.fact, # TODO: (Task P0.2) Update here (where None) to pass the fact data to the template
-        None, 
-        None,
-        None
+        random_fact = fact.fact, # TODO: (Task P0.2) Update here (where None) to pass the fact data to the template
+        random_fact_id = fact.id
     )
