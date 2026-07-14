@@ -61,9 +61,13 @@ class TestGetFact:
 
         # ACT
         # TODO: Call the get_fact function
+        result = get_fact()
 
         # ASSERT
         # TODO: Verify that the Fact object is created with default values for likes/dislikes
+        assert isinstance(result, Fact)
+        assert result.likes == 0
+        assert result.dislikes == 0
 
     @patch.object(sys.modules['database.get_fact'], 'SQLiteConnectionProvider')
     def test_get_fact_no_results_found(self, mock_provider_class):
@@ -79,10 +83,14 @@ class TestGetFact:
         mock_cursor.fetchone.return_value = None
 
         # ACT
-       # TODO: Call the get_fact function
+        # TODO: Call the get_fact function
+        result = get_fact()
 
         # ASSERT
         # TODO: Verify that the Fact object is created with default values for likes/dislikes
+        assert isinstance(result, Fact)
+        assert result.likes == 0
+        assert result.dislikes == 0
 
         # Verify SQL execution
         mock_cursor.execute.assert_called_once()
