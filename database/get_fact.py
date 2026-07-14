@@ -3,6 +3,7 @@
 from typing import List, Optional
 from fact import Fact
 from .provider import SQLiteConnectionProvider
+import random
 
 # TODO: (Task P5.1) Add optional category parameter to function definition
 def get_fact() -> Fact:
@@ -10,12 +11,15 @@ def get_fact() -> Fact:
     with provider.cursor() as cur:
         # TODO: (Task P5.1) Use the category parameter to optionally filter the random fact query
         # TODO: (Task P0.1) Write SQL query to select a random fact from the database
-        cur.execute("") # SQL query goes here
+        cur.execute("""SELECT * FROM facts
+                    ORDER BY RANDOM()
+                    LIMIT 1;""")
         # TODO: (Task P3.1) Add the likes and dislikes counts to the SQL query
         # TODO: (Task P4.2) Add the category column to the SQL query
         result = cur.fetchone()
         if result:
             # TODO: (Task P0.1) Create and return a Fact object using the data from the database result
+            return Fact(result['id'], result['fact'])
             # TODO: (Task P3.1) Add the likes and dislikes counts to the Fact object
             # TODO: (Task P4.2) Add the category information
             return Fact()
