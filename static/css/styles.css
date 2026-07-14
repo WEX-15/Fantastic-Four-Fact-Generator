@@ -88,7 +88,7 @@ body {
     padding: 20px 30px;
     /*  TASK: Change colour of your navbar (the bar at the top of your website that contains the links to different pages) and text colour */
     /* OPTIONAL TASK: Change the intensity of the background blur effect */
-    background-color: rgba(255, 255, 255, 0.7);
+    background-color: rgba(255, 246, 123, 0.7);
     color: #493b3b;
     backdrop-filter: blur(10px);
     /* END OF TASK */
@@ -100,9 +100,9 @@ body {
     text-decoration: none;
     /*  TASK: Change font of your navbar item text */
     /* OPTIONAL TASK: Change font size and boldness of your navbar item text */
-    font-family: Rockwell, "Courier Bold", Courier, Georgia, Times, "Times New Roman", serif;
+    font-family: "Comic Sans MS", cursive;
     font-size: 1.8rem;
-    font-weight: 500;
+    font-weight: 800;
     /*END OF TASK*/
     padding: 14px 16px;
     /*  TASK: Change colour of your navbar item text */
@@ -205,7 +205,7 @@ body {
 
 .main-container h1 {
     /*TASK: Choose font for your headings */
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Lucida Console", monospace;
     font-size: 3.5rem;
     font-weight: 700;
     /*END OF TASK*/
@@ -218,7 +218,7 @@ body {
 
 .main-container p {
     /*TASK: Choose font for your main text */
-    font-family: 'Inter', sans-serif;
+    font-family: Papyrus, fantasy;
     /* OPTIONAL TASK: Change font size, boldness, opacity of your main text */
     font-size: 1.4rem;
     font-weight: 400;
@@ -256,8 +256,8 @@ body {
     The border color can be adjusted to create a stronger or softer outline, depending on the look you're going for.
     The text color can also be changed to ensure good contrast and readability against the background colors you choose!
     */
-    background: linear-gradient(135deg, #ecc2bd, #f2d4d3);
-    border: 2px solid #b59390;
+    background: linear-gradient(135deg, #adaba4, #573c18);
+    border: 2px solid #2d2707;
     color: #292121;
     /*END OF TASK*/
     cursor: pointer;
