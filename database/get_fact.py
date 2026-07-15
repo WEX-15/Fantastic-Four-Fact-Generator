@@ -3,7 +3,6 @@
 from typing import List, Optional
 from fact import Fact
 from .provider import SQLiteConnectionProvider
-import random
 
 # TODO: (Task P5.1) Add optional category parameter to function definition
 def get_fact() -> Fact:
@@ -19,7 +18,7 @@ def get_fact() -> Fact:
         result = cur.fetchone()
         if result:
             # TODO: (Task P0.1) Create and return a Fact object using the data from the database result
-            return Fact(result['id'], result['fact'])
+            return Fact(result['id'], result['fact'], likes=result['likes'], dislikes=result['dislikes'])
             # TODO: (Task P3.1) Add the likes and dislikes counts to the Fact object
             # TODO: (Task P4.2) Add the category information
         else:
