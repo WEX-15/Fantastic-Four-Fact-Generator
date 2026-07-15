@@ -70,9 +70,16 @@ class TestVoteFact:
 
         # ACT
         # TODO: Call the vote_fact function with a dislike vote
+        result = vote_fact(2, "dislike")
 
         # ASSERT
         # TODO: Verify the returned Fact object has the expected values
+        assert isinstance(result, Fact)
+        assert result.id == 2
+        assert result.fact == "Another fact"
+        assert result.category == "history"
+        assert result.likes == 5
+        assert result.dislikes == 8
 
         # Verify SQL execution
         assert mock_cursor.execute.call_count == 2
