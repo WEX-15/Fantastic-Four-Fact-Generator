@@ -60,7 +60,7 @@
             const button = document.querySelector('.fact-generator-button');
             const buttonText = document.getElementById('button-text');
             const factText = document.getElementById('fact-text');
-            const selectedCategory = document.getElementById('category-filter').value;
+            const selectedCategory = document.getElementById('category-filter')?.value || '';
             
             // Show loading state
             buttonText.textContent = 'Loading...';
@@ -90,7 +90,7 @@
 
                     // Update the category
                     const factCategory = document.getElementById('fact-category');
-                    factCategory.textContent = data.category;
+                    if (factCategory) factCategory.textContent = data.category;
                     
                     // Update voting counts and button attributes for the new fact
                     const likeButton = document.querySelector('.like-button');
