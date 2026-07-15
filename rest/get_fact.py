@@ -25,5 +25,7 @@ def get_route():
     return render_template(
         "generate.html",
         random_fact = fact.fact, # TODO: (Task P0.2) Update here (where None) to pass the fact data to the template
-        random_fact_id = fact.id
+        random_fact_id = fact.id,
+        random_fact_likes = getattr(fact, "likes", 0),
+        random_fact_dislikes = getattr(fact, "dislikes", 0)
     )
