@@ -127,15 +127,15 @@
                 console.error('No fact ID provided');
                 return;
             }
-            const url = ''; // TODO: (Task P3.4) Set the correct URL for the vote endpoint
-            const likeCount = document.getElementById(``); // TODO: (Task P3.4) Set the correct ID for the like count element based on the fact ID
-            const dislikeCount = document.getElementById(``); // TODO: (Task P3.4) Set the correct ID for the dislike count element based on the fact ID
+            const url = '/vote'; // TODO: (Task P3.4) Set the correct URL for the vote endpoint
+            const likeCount = document.getElementById(`likeCount.id`); // TODO: (Task P3.4) Set the correct ID for the like count element based on the fact ID
+            const dislikeCount = document.getElementById(`dislikeCount.id`); // TODO: (Task P3.4) Set the correct ID for the dislike count element based on the fact ID
 
             try {
                 const response = await fetch(url, {
-                    method: '', // TODO: (Task P3.4) Set the HTTP method
+                    method: 'POST', // TODO: (Task P3.4) Set the HTTP method
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({  }) // TODO: (Task P3.4) Include the fact ID and vote type in the request body
+                    body: JSON.stringify({factID, type}) // TODO: (Task P3.4) Include the fact ID and vote type in the request body
                 });
 
                 if (!response.ok) {
@@ -147,9 +147,11 @@
                 // Get the data with the new like/dislike count from the response
                 const data = await response.json();
                 if (type === 'like') {
-                    // TODO: (Task P3.4) Update the like count on the page to use the new like count
+                    likeCount.id = `like-count-${data.id}`
+                    likeCount.textContent = data.new_count// TODO: (Task P3.4) Update the like count on the page to use the new like count
                 } else {
-                    // TODO: (Task P3.4) Update the dislike count on the page to use the new dislike count
+                    dislikeCount.id = `dislike-count-${data.id}`
+                    dislikeCount.textContent = data.new_count// TODO: (Task P3.4) Update the dislike count on the page to use the new dislike count
                 }
             } catch (error) {
                 console.error('Error voting:', error);
